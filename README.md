@@ -1,22 +1,17 @@
 # Vandalur Puli — The Sheru Bhai Saga
 
-A fictional Tamil meme-inspired browser adventure.
+A fictional Tamil meme-inspired browser adventure. [Play](https://appcraft-by-k.github.io/Vandalur-Puli-The-Sheru-Bhai-Saga/).
 
-[Play on GitHub Pages](https://appcraft-by-k.github.io/Vandalur-Puli-The-Sheru-Bhai-Saga/)
-
-## Campaign
-1. Escape: jump over obstacles before rescue pressure fills.
-2. Search: collect all three clues and reach the exit.
-3. Duel: approach Sheru, attack and jump over telegraphed shockwaves. The boss speeds up at half health.
+## Gameplay
+Three chapters: zoo escape, village clue exploration, and palace duel with Sheru Bhai. Includes a story intro, reunion ending, checkpoint retry, pause, sound toggle and sharing.
 
 ## Controls
-Arrow keys or A/D to move, Space or Up to jump, X to attack, P to pause. Touch controls are provided. Enable sound with the sound button.
+Arrow keys or A/D move; Space/Up jumps; X interacts or attacks; P pauses. Touch controls are inside the game. Landscape recommended on phones.
 
-## Run locally
-Serve the repository root with any static HTTP server (for example `python -m http.server 8000`) and open localhost:8000. No dependencies or backend required.
+## Run and deploy
+Serve the repository root via any static HTTP server. No dependencies or build step. GitHub Pages uses main/root. Both index.html and preview.html launch the painted version. Older source files remain for reference.
 
-## Implementation
-Native Canvas, JavaScript modules, responsive CSS, original SVG artwork, synthesized audio and localStorage chapter checkpoints. GitHub Pages serves the root directory.
+## Artwork and validation
+Generated painted panoramas and masked character poses are included as WebP. Two exploration poses and transform effects, not a full hand-animated atlas. Rescue uses a portrait and pressure meter; village interactions use clue markers rather than fully animated NPCs. Synthesized audio. Local Chromium fixed-step simulation completed all three chapters and victory without JS errors; mobile viewport controls checked. Actual mobile device and production deployment still require verification.
 
-## Known limitations
-Artwork is stylized vector art, not the approved hand-painted concept imagery. Animation is procedural. Browser/device playtesting and deployment verification are outstanding. This is fictional parody, not a depiction of the real wildlife incident.
+Fictional parody, not a depiction of the real wildlife incident.
